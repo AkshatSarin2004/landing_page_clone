@@ -263,27 +263,33 @@ footer .questions {
 }
 
 
-
-@media screen and (max-width: 1300px) {
-
-    nav{
-        max-width: 90vw;
+@media screen and (max-width: 1024px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        height: auto;
     }
 
-    .first {
+    .first, .second, .third {
         flex-wrap: wrap;
+        text-align: center;
     }
 
-    .img img {
-        width: 305px;
+    .first .img img,
+    .second .img img,
+    .third .img img {
+        max-width: 100%;
+        height: auto;
     }
 
-    .img video {
-        width: 305px;
+    .first .img video,
+    .third .img video {
+        max-width: 90%;
+        height: auto;
     }
 
     #text> :nth-child(1) {
-        font-size: 32px;
+        font-size: 40px;
     }
 
     #text> :nth-child(2) {
@@ -291,54 +297,72 @@ footer .questions {
     }
 
     #text> :nth-child(3) {
-        font-size: 18px;
+        font-size: 16px;
     }
 
-    #text-buttons {
-        display: flex;
+    .footer {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile (≤768px) */
+@media screen and (max-width: 768px) {
+    #f {
         flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 16px;
+        gap: 12px;
     }
 
-    .faq h2 {
-    text-align : center;
-        font-size: 32px;
+    #f input {
+        width: 100%;
+        padding: 10px;
+    }
+
+    #f button {
+        width: 100%;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
     }
 
     footer {
-        max-width: 90vw;
-        padding: 75px 0;
+        padding: 40px 20px;
     }
 
-    .footer-item{
-        align-items: center;
+    .faq h2 {
+        font-size: 28px;
     }
- 
 
-}
-
-
-
-@media screen and (max-width: 1300px) {
-
-    .footer {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 25px;
+    .q {
+        width: 90vw;
+        font-size: 18px;
     }
 }
 
+/* Small Mobile (≤480px) */
+@media screen and (max-width: 480px) {
+    #text> :nth-child(1) {
+        font-size: 28px;
+    }
 
-.footer a {
-    font-size: 14px;
-    color: white;
+    #text> :nth-child(2) {
+        font-size: 16px;
+    }
+
+    #text> :nth-child(3) {
+        font-size: 14px;
+    }
+
+    .first>div :first-child,
+    .second>div :first-child,
+    .third>div :first-child {
+        font-size: 24px;
+    }
+
+    .first>div :nth-child(2),
+    .second>div :nth-child(2),
+    .third>div :nth-child(2) {
+        font-size: 14px;
+    }
 }
-
-.footer-item {
-    display: flex;
-    flex-direction: column;
-    gap: 23px;
-}
-
