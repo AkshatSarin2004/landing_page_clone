@@ -255,8 +255,10 @@ footer .questions {
     padding: 34px 0;
 }
 
-
-.footer {
+.footer a{
+    color:white;
+}
+.footer-item{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     color: white;
